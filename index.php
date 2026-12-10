@@ -1,4 +1,3 @@
-
 <?php
 // 1. Отримуємо JSON за допомогою file_get_contents()
 $source = __DIR__ . '/data.json';

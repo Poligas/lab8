@@ -1,0 +1,28 @@
+{
+  "status": "ok",
+  "groups": [
+    {
+      "group": "1KN-23б",
+      "people": [
+        { "name": "Іван", "surname": "Петренко", "age": 19, "email": "ivan.petrenko@example.com", "city": "Вінниця" },
+        { "name": "Олена", "surname": "Коваленко", "age": 18, "email": "olena.kovalenko@example.com", "city": "Київ" },
+        { "name": "Андрій", "surname": "Шевчук", "age": 20, "email": "andrii.shevchuk@example.com", "city": "Львів" }
+      ]
+    },
+    {
+      "group": "2KN-23б",
+      "people": [
+        { "name": "Марія", "surname": "Бондаренко", "age": 19, "email": "maria.bondarenko@example.com", "city": "Хмельницький" },
+        { "name": "Дмитро", "surname": "Ткаченко", "age": 21, "email": "dmytro.tkachenko@example.com", "city": "Житомир" }
+      ]
+    },
+    {
+      "group": "3KN-23б",
+      "people": [
+        { "name": "Софія", "surname": "Мельник", "age": 18, "email": "sofiia.melnyk@example.com", "city": "Одеса" },
+        { "name": "Максим", "surname": "Кравчук", "age": 20, "email": "maksym.kravchuk@example.com", "city": "Тернопіль" },
+        { "name": "Анна", "surname": "Савченко", "age": 19, "email": "anna.savchenko@example.com", "city": "Полтава" }
+      ]
+    }
+  ]
+}
